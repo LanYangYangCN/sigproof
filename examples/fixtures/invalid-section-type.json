@@ -1,0 +1,5 @@
+{
+  "schema": "sigproof.policy.v1",
+  "name": "bad-section",
+  "scheme": "strict"
+}

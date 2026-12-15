@@ -1,0 +1,14 @@
+{
+  "schema": "sigproof.policy.v1",
+  "name": "mixed-hints-and-breach",
+  "scheme": {
+    "algorithm": "hmac-sha1",
+    "comparison": "early-exit"
+  },
+  "payload": {
+    "scope": "partial"
+  },
+  "secret": {
+    "lengthBytes": 16
+  }
+}

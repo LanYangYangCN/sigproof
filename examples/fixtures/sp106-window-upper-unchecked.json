@@ -1,0 +1,8 @@
+{
+  "schema": "sigproof.policy.v1",
+  "name": "sp106-window-upper-unchecked",
+  "timestamp": {
+    "check": "none",
+    "window": "upper-bound-only"
+  }
+}

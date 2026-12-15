@@ -1,0 +1,11 @@
+{
+  "schema": "sigproof.policy.v1",
+  "name": "sound-nonce-cache-equal",
+  "timestamp": {
+    "toleranceMs": 600000
+  },
+  "replay": {
+    "mode": "nonce-cache",
+    "nonceTtlMs": 600000
+  }
+}

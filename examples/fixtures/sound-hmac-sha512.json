@@ -1,0 +1,10 @@
+{
+  "schema": "sigproof.policy.v1",
+  "name": "sound-hmac-sha512",
+  "scheme": {
+    "algorithm": "hmac-sha512"
+  },
+  "secret": {
+    "lengthBytes": 64
+  }
+}

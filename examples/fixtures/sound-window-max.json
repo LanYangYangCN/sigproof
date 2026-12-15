@@ -1,0 +1,7 @@
+{
+  "schema": "sigproof.policy.v1",
+  "name": "sound-window-max",
+  "timestamp": {
+    "toleranceMs": 86400000
+  }
+}

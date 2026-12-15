@@ -1,0 +1,11 @@
+{
+  "schema": "sigproof.policy.v1",
+  "name": "sp108-closure-unchecked",
+  "timestamp": {
+    "check": "none"
+  },
+  "replay": {
+    "mode": "nonce-cache",
+    "nonceTtlMs": 100000
+  }
+}

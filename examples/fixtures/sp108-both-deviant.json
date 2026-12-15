@@ -1,0 +1,11 @@
+{
+  "schema": "sigproof.policy.v1",
+  "name": "sp108-both-deviant",
+  "timestamp": {
+    "toleranceMs": 1000000
+  },
+  "replay": {
+    "mode": "nonce-cache",
+    "nonceTtlMs": 400000
+  }
+}

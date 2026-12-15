@@ -1,0 +1,10 @@
+{
+  "schema": "sigproof.policy.v1",
+  "name": "sp108-window-too-wide",
+  "timestamp": {
+    "toleranceMs": 1000000
+  },
+  "replay": {
+    "mode": "nonce-cache"
+  }
+}

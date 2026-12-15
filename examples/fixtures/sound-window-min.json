@@ -1,0 +1,7 @@
+{
+  "schema": "sigproof.policy.v1",
+  "name": "sound-window-min",
+  "timestamp": {
+    "toleranceMs": 1000
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "schema": "sigproof.policy.v1",
+  "name": "opaque-payload-scope",
+  "payload": {
+    "scope": "opaque"
+  }
+}

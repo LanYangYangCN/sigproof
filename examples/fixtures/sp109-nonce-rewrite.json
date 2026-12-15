@@ -1,0 +1,10 @@
+{
+  "schema": "sigproof.policy.v1",
+  "name": "sp109-nonce-rewrite",
+  "payload": {
+    "scope": "partial"
+  },
+  "replay": {
+    "mode": "nonce-cache"
+  }
+}

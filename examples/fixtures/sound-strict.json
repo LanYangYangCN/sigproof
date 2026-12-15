@@ -1,0 +1,25 @@
+{
+  "schema": "sigproof.policy.v1",
+  "name": "sound-strict",
+  "scheme": {
+    "algorithm": "hmac-sha256",
+    "algorithmSource": "policy-fixed",
+    "comparison": "constant-time"
+  },
+  "payload": {
+    "scope": "full"
+  },
+  "timestamp": {
+    "binding": "signed",
+    "check": "enforced",
+    "window": "absolute",
+    "toleranceMs": 300000
+  },
+  "replay": {
+    "mode": "none",
+    "nonceTtlMs": 600000
+  },
+  "secret": {
+    "lengthBytes": 32
+  }
+}

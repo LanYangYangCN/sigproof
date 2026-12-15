@@ -1,0 +1,11 @@
+{
+  "schema": "sigproof.policy.v1",
+  "name": "multi-unsafe",
+  "scheme": {
+    "algorithmSource": "header-trusted"
+  },
+  "timestamp": {
+    "binding": "unsigned",
+    "check": "none"
+  }
+}

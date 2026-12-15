@@ -1,0 +1,7 @@
+{
+  "schema": "sigproof.policy.v1",
+  "name": "sp102-weak-digest",
+  "scheme": {
+    "algorithm": "hmac-sha1"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "schema": "sigproof.policy.v1",
+  "name": "sound-nonce-cache",
+  "replay": {
+    "mode": "nonce-cache"
+  }
+}

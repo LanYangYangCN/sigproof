@@ -1,0 +1,7 @@
+{
+  "schema": "sigproof.policy.v1",
+  "name": "sp101-alg-none",
+  "scheme": {
+    "algorithmSource": "header-trusted"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "schema": "sigproof.policy.v1",
+  "name": "opaque-replay-mode",
+  "replay": {
+    "mode": "opaque"
+  }
+}

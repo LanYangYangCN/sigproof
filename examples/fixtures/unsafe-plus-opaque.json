@@ -1,0 +1,10 @@
+{
+  "schema": "sigproof.policy.v1",
+  "name": "unsafe-plus-opaque",
+  "payload": {
+    "scope": "partial"
+  },
+  "timestamp": {
+    "check": "opaque"
+  }
+}

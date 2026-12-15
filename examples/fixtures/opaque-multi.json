@@ -1,0 +1,13 @@
+{
+  "schema": "sigproof.policy.v1",
+  "name": "opaque-multi",
+  "scheme": {
+    "comparison": "opaque"
+  },
+  "timestamp": {
+    "check": "opaque"
+  },
+  "replay": {
+    "mode": "opaque"
+  }
+}

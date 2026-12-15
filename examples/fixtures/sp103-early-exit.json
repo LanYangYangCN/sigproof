@@ -1,0 +1,7 @@
+{
+  "schema": "sigproof.policy.v1",
+  "name": "sp103-early-exit",
+  "scheme": {
+    "comparison": "early-exit"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "schema": "sigproof.policy.v1",
+  "name": "bad-field",
+  "scheme": {
+    "algo": "hmac-sha256"
+  }
+}

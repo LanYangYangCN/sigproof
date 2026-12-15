@@ -1,0 +1,7 @@
+{
+  "schema": "sigproof.policy.v1",
+  "name": "bad-range",
+  "timestamp": {
+    "toleranceMs": 999
+  }
+}

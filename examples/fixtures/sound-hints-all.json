@@ -1,0 +1,11 @@
+{
+  "schema": "sigproof.policy.v1",
+  "name": "sound-hints-all",
+  "scheme": {
+    "algorithm": "hmac-sha1",
+    "comparison": "early-exit"
+  },
+  "secret": {
+    "lengthBytes": 16
+  }
+}

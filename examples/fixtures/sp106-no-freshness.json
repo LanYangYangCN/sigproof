@@ -1,0 +1,7 @@
+{
+  "schema": "sigproof.policy.v1",
+  "name": "sp106-no-freshness",
+  "timestamp": {
+    "check": "none"
+  }
+}
